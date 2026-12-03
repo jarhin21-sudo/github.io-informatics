@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>    <link rel="stylesheet" href="style.css">
+  <title> All About Me </title>
+  </head>
+  <body>
+  <div class="box col1"></div>
+  <h1>Welcome to My Webpage</h1>
+  <h2> My Education</h2>
+  <h2> Undergraduate</h2>
+  <p> I did my undergraduate work at Indiana University and studied Data Science.</p>
+  <ol><li>Freshman</li>
+  <li> Sophomore</li>
+  <li> Junior</li>
+  <li> Senior</li>
+  </ol>
+  <h4>Relevant Coursework</h4>
+  <ul> <li>Intro to Programming </li>
+  <li>Intro to Informatics </li>
+  </ul>
+  <p>My favorite websites: 
+  <a href= "https://www.pro-football-reference.com/years/2026/index.htm">NFL</a>
+  <a href="https://en.wikipedia.org/wiki/LeBron_James">Lebron</a>
+  <a href= "https://www.youtube.com">Youtube</a>
+  <a href= "https://www.linkedin.com/in/joel-arhin-41454a229/">LinkedIn</a>
+  <a href= "https://www.nasa.gov"> NASA</a></p>
+  <img src="logo.png" alt="logo.png">
+  <alt> Seattle Seahawks</alt>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.2/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
+    
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+
+    <main>
+    </main>
+    <script src="sketch.js"></script>
+  </body>
+</html>
+  
