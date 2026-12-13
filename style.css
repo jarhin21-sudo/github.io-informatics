@@ -17,8 +17,8 @@ canvas {
   display: block;
 }
 img {
-  max-width: 60%;
-  max-height: 250px;
+  max-width: 1000%;
+  max-height: 450px;
   width: auto;
   height: auto;
 }
