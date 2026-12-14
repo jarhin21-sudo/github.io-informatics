@@ -27,7 +27,7 @@ body > * {
   margin-right: auto;
 }
 a {
-  color: #660000;
+  color: #990000;
   text-decoration: underline;
   margin-right: 12px;
   font-weight: 500;
@@ -35,7 +35,7 @@ a {
   text-align: center;
 }
 a:hover {
-  text-decoration: underline;
+  color: #660000;
 }
 figcaption, .caption {
   display: block;
