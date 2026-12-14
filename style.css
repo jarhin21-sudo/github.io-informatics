@@ -19,6 +19,7 @@ html, body {
   line-height: 1.6;
   background-color: #f8f9fa;
   color: #212529;
+  text-align: center;
 }
 body > * {
   max-width: 770px;
