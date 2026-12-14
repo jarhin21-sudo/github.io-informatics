@@ -22,3 +22,12 @@ img {
   width: auto;
   height: auto;
 }
+html, body {
+  margin: 0;
+  padding: 20px;
+  font-family: system-ui, -apple-system,
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+  
