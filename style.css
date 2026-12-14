@@ -28,7 +28,7 @@ body > * {
 }
 a {
   color: #990000;
-  text-decoration: none;
+  text-decoration: underline;
   margin-right: 12px;
   font-weight: 500;
   display: inline-block;
